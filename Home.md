@@ -4,10 +4,10 @@ The DVD Detection Library (libdvdetect) is a library to lookup DVDs in a databas
 
 What the library does not provide is DVD ripping and decryption. It reads the structure (e.g. titles and chapters) and generates a special checksum to look up the database.
 
-More details at http://www.dvdetect.de . The database can also be searched using a web browser at http://search.dvdetect.de/ .
+More details at http://www.dvdetect.de. The database can also be searched using a web browser at http://search.dvdetect.de/.
 
 Note:
 
-This is a beta version. Please check http://www.dvdetect.de/13/ for news updates.
+This is a beta version. Please check http://www.dvdetect.de/13/ for news updates or click on the "Watch" button above to get notified whenever changes are committed.
 
 [libdvdetect DVD Online Database Web Site](http://www.dvdetect.de/)
