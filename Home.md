@@ -1,6 +1,6 @@
 The libdvdetect library provides fast lookup of DVDs, similar to existing services for CDs like Gracenote, freeDB or MusicBrainz. See [Features](Features).
 
-This code has been release under the GNU LESSER GENERAL PUBLIC LICENSE see [http://www.gnu.org/licenses](http://www.gnu.org/licenses/).
+This code has been released under the GNU LESSER GENERAL PUBLIC LICENSE see [http://www.gnu.org/licenses](http://www.gnu.org/licenses/).
 
 ![Explorer Window](http://www.dvdetect.de/fileadmin/user_upload/libDVDetectExplorer.png)
 
